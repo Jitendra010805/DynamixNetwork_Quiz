@@ -264,4 +264,8 @@ function showResult(){
     </div>
   `;
   document.getElementById('finish-btn').addEventListener('click', ()=>showStep(step1));
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> bf2b80ca66ccd0416b2196c6b0c386c48b063323
